@@ -1,0 +1,9 @@
+Summary of numbers
+Step-2 run 7e2848907e; step-3 runs SVM 75855fea11, EEGNet 445fbfb5df, EEGConformer 5c46d7f05f, GCTNet 9458327a38
+Effect map HUSM EC: 523/836 FDR cells, largest d -3.00
+Effect map HUSM EO: 514/836 FDR cells, largest d -2.40
+Effect map MODMA EC: 0/5632 FDR cells, largest d 0.78
+Effect map PREDCT EC: 0/2640 FDR cells, largest d 0.58
+Effect map PREDCT EO: 0/2640 FDR cells, largest d 0.58
+Transfer PRED+CT->HUSM probability range: [[0.442, 0.511], [0.463, 0.508], [0.449, 0.518]]
+Transfers with chance inside the CI: 14 of 18

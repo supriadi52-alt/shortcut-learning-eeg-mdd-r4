@@ -1,0 +1,9 @@
+model,cond,acc_duplicates,acc_rest,n_dup
+SVM,EC,100.0,92.3,4
+SVM,EO,75.0,90.4,4
+EEGNet,EC,100.0,90.4,4
+EEGNet,EO,50.0,88.5,4
+EEGConformer,EC,100.0,90.4,4
+EEGConformer,EO,100.0,88.5,4
+GCTNet,EC,100.0,90.4,4
+GCTNet,EO,100.0,94.2,4

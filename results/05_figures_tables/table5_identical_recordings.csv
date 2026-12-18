@@ -1,0 +1,5 @@
+dataset,condition,sid_a,sid_b,n_samples_a,best_lag_samples,peak_xcorr_ch0,max_abs_diff_uV,identical
+HUSM,EC,sub-HS27,sub-HS30,75000,0,1.0,0.0,True
+HUSM,EC,sub-MDDS33,sub-MDDS34,74000,0,1.0,0.0,True
+HUSM,EO,sub-HS27,sub-HS30,75000,0,1.0,0.0,True
+HUSM,EO,sub-MDDS33,sub-MDDS34,74000,0,1.0,0.0,True

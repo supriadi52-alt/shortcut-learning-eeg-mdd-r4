@@ -1,0 +1,13 @@
+n2_id,model,split,ds,cond,band_removed,mean,std,count
+03e352969a,EEGNet,segment,PREDCT,EC,alpha,0.769,,1
+03e352969a,EEGNet,segment,PREDCT,EC,beta,0.751,,1
+03e352969a,EEGNet,segment,PREDCT,EC,delta,0.818,,1
+03e352969a,EEGNet,segment,PREDCT,EC,gamma,0.826,,1
+03e352969a,EEGNet,segment,PREDCT,EC,none,0.848,,1
+03e352969a,EEGNet,segment,PREDCT,EC,theta,0.857,,1
+03e352969a,EEGNet,segment,PREDCT,EO,alpha,0.7,,1
+03e352969a,EEGNet,segment,PREDCT,EO,beta,0.696,,1
+03e352969a,EEGNet,segment,PREDCT,EO,delta,0.71,,1
+03e352969a,EEGNet,segment,PREDCT,EO,gamma,0.705,,1
+03e352969a,EEGNet,segment,PREDCT,EO,none,0.726,,1
+03e352969a,EEGNet,segment,PREDCT,EO,theta,0.708,,1

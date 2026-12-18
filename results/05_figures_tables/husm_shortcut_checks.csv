@@ -1,0 +1,53 @@
+check,cond,model,value
+low cluster: n with 20 signals / n in cluster,EC,-,28/28
+controls in low cluster,EC,-,"sub-HS16, sub-HS24, sub-HS27, sub-HS30"
+"rho HC normal-bandwidth only, 35-45 vs 20-30",EC,SVM,"-0.47 (p=0.025, n=23)"
+"rho HC, line-noise ratio",EC,SVM,"-0.42 (p=0.030, n=27)"
+AUROC within 20-signal recordings,EC,SVM,0.91 (MDD 28 / HC 5)
+AUROC within 2013 recordings,EC,SVM,0.97 (MDD 29 / HC 18)
+AUROC within normal-bandwidth cluster,EC,SVM,0.97 (MDD 5 / HC 23)
+"MDD with normal bandwidth: p (min-max), n called MDD",EC,SVM,"0.47-0.75, 4/5"
+"rho HC normal-bandwidth only, 35-45 vs 20-30",EC,EEGNet,"-0.73 (p=0.000, n=23)"
+"rho HC, line-noise ratio",EC,EEGNet,"-0.59 (p=0.001, n=27)"
+AUROC within 20-signal recordings,EC,EEGNet,0.99 (MDD 28 / HC 5)
+AUROC within 2013 recordings,EC,EEGNet,0.99 (MDD 29 / HC 18)
+AUROC within normal-bandwidth cluster,EC,EEGNet,0.97 (MDD 5 / HC 23)
+"MDD with normal bandwidth: p (min-max), n called MDD",EC,EEGNet,"0.61-0.95, 5/5"
+"rho HC normal-bandwidth only, 35-45 vs 20-30",EC,EEGConformer,"-0.73 (p=0.000, n=23)"
+"rho HC, line-noise ratio",EC,EEGConformer,"-0.62 (p=0.001, n=27)"
+AUROC within 20-signal recordings,EC,EEGConformer,0.90 (MDD 28 / HC 5)
+AUROC within 2013 recordings,EC,EEGConformer,0.97 (MDD 29 / HC 18)
+AUROC within normal-bandwidth cluster,EC,EEGConformer,0.96 (MDD 5 / HC 23)
+"MDD with normal bandwidth: p (min-max), n called MDD",EC,EEGConformer,"0.05-0.94, 4/5"
+"rho HC normal-bandwidth only, 35-45 vs 20-30",EC,GCTNet,"-0.32 (p=0.134, n=23)"
+"rho HC, line-noise ratio",EC,GCTNet,"-0.47 (p=0.014, n=27)"
+AUROC within 20-signal recordings,EC,GCTNet,0.78 (MDD 28 / HC 5)
+AUROC within 2013 recordings,EC,GCTNet,0.91 (MDD 29 / HC 18)
+AUROC within normal-bandwidth cluster,EC,GCTNet,0.80 (MDD 5 / HC 23)
+"MDD with normal bandwidth: p (min-max), n called MDD",EC,GCTNet,"0.17-0.82, 3/5"
+low cluster: n with 20 signals / n in cluster,EO,-,28/28
+controls in low cluster,EO,-,"sub-HS16, sub-HS24, sub-HS27, sub-HS30"
+"rho HC normal-bandwidth only, 35-45 vs 20-30",EO,SVM,"-0.56 (p=0.005, n=23)"
+"rho HC, line-noise ratio",EO,SVM,"-0.53 (p=0.005, n=27)"
+AUROC within 20-signal recordings,EO,SVM,0.87 (MDD 28 / HC 5)
+AUROC within 2013 recordings,EO,SVM,0.97 (MDD 29 / HC 18)
+AUROC within normal-bandwidth cluster,EO,SVM,0.98 (MDD 5 / HC 23)
+"MDD with normal bandwidth: p (min-max), n called MDD",EO,SVM,"0.48-0.82, 4/5"
+"rho HC normal-bandwidth only, 35-45 vs 20-30",EO,EEGNet,"-0.57 (p=0.005, n=23)"
+"rho HC, line-noise ratio",EO,EEGNet,"-0.71 (p=0.000, n=27)"
+AUROC within 20-signal recordings,EO,EEGNet,0.94 (MDD 28 / HC 5)
+AUROC within 2013 recordings,EO,EEGNet,0.98 (MDD 29 / HC 18)
+AUROC within normal-bandwidth cluster,EO,EEGNet,0.90 (MDD 5 / HC 23)
+"MDD with normal bandwidth: p (min-max), n called MDD",EO,EEGNet,"0.52-0.90, 5/5"
+"rho HC normal-bandwidth only, 35-45 vs 20-30",EO,EEGConformer,"-0.75 (p=0.000, n=23)"
+"rho HC, line-noise ratio",EO,EEGConformer,"-0.63 (p=0.000, n=27)"
+AUROC within 20-signal recordings,EO,EEGConformer,0.96 (MDD 28 / HC 5)
+AUROC within 2013 recordings,EO,EEGConformer,0.98 (MDD 29 / HC 18)
+AUROC within normal-bandwidth cluster,EO,EEGConformer,0.98 (MDD 5 / HC 23)
+"MDD with normal bandwidth: p (min-max), n called MDD",EO,EEGConformer,"0.47-0.98, 4/5"
+"rho HC normal-bandwidth only, 35-45 vs 20-30",EO,GCTNet,"-0.42 (p=0.048, n=23)"
+"rho HC, line-noise ratio",EO,GCTNet,"-0.58 (p=0.002, n=27)"
+AUROC within 20-signal recordings,EO,GCTNet,0.85 (MDD 28 / HC 5)
+AUROC within 2013 recordings,EO,GCTNet,0.93 (MDD 29 / HC 18)
+AUROC within normal-bandwidth cluster,EO,GCTNet,0.83 (MDD 5 / HC 23)
+"MDD with normal bandwidth: p (min-max), n called MDD",EO,GCTNet,"0.04-0.89, 4/5"

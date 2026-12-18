@@ -1,0 +1,8 @@
+# Copy to config.yaml and set the three dataset folders. Relative paths are resolved from this file's folder.
+data:
+  HUSM: /path/to/nm000114          # HUSM, BIDS copy on NEMAR (nm000114); figshare release doi:10.6084/m9.figshare.4244171
+  MODMA: /path/to/EEG_128channels_resting_lanzhou_2015   # MODMA 128-channel resting EEG (.mat files + subject .xlsx), on application
+  PREDCT: /path/to/ds003478        # PRED+CT, OpenNeuro ds003478 v1.1.0 (BIDS, EEGLAB .set)
+output: outputs                    # every step writes to its own subfolder here
+workers: null                      # null = one worker per GPU (one on CPU); or a number
+quick: false                       # true only for the synthetic smoke test (shorter training, fewer resamples)

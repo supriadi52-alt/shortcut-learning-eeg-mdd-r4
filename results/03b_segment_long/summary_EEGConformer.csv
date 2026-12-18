@@ -1,0 +1,13 @@
+n2_id,model,split,ds,cond,band_removed,mean,std,count
+fbda77e9cd,EEGConformer,segment,PREDCT,EC,alpha,0.854,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EC,beta,0.902,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EC,delta,0.988,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EC,gamma,0.979,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EC,none,0.984,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EC,theta,0.983,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EO,alpha,0.753,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EO,beta,0.758,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EO,delta,0.733,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EO,gamma,0.775,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EO,none,0.809,,1
+fbda77e9cd,EEGConformer,segment,PREDCT,EO,theta,0.796,,1
