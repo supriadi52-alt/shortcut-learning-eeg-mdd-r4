@@ -33,8 +33,8 @@ recording bandwidth, repeated recordings) and how strongly the models rely on th
 ## Installation
 
 ```bash
-git clone https://github.com/supriadi52-alt/shortcut-learning-eeg-mdd-r4.git
-cd shortcut-learning-eeg-mdd-r4
+git clone https://github.com/supriadi52-alt/shortcut-eeg.git
+cd shortcut-eeg
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```

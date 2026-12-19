@@ -4,6 +4,7 @@ title: "Shortcut learning in EEG-based depression detection: an empirical evalua
 type: software
 version: 1.0.0
 license: MIT
+repository-code: "https://github.com/supriadi52-alt/shortcut-eeg"
 authors:
   - family-names: Supriadi
   - family-names: Kurniawan
