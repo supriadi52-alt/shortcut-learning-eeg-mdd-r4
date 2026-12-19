@@ -2,7 +2,7 @@
 
 Code and results for the article
 
-> Supriadi, Y. I. Kurniawan, A. A. Ajhari, M. H. Hunafa, M. Pratama, W. Jatmiko.
+> Supriadi, Y. I. Kurniawan, A. A. Ajhari, M. Pratama, W. Jatmiko.
 > *Shortcut learning in EEG-based depression detection: an empirical evaluation.*
 > Submitted to *Biomedical Signal Processing and Control*.
 
@@ -33,8 +33,8 @@ recording bandwidth, repeated recordings) and how strongly the models rely on th
 ## Installation
 
 ```bash
-git clone https://github.com/<user>/eeg-mdd-shortcut-learning.git
-cd eeg-mdd-shortcut-learning
+git clone https://github.com/supriadi52-alt/shortcut-learning-eeg-mdd-r4.git
+cd shortcut-learning-eeg-mdd-r4
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```

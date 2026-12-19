@@ -1,0 +1,14 @@
+# EEG data, intermediate arrays and local outputs are never committed
+*.edf
+*.bdf
+*.set
+*.fdt
+*.mat
+*.npz
+*.npy
+data/
+outputs/
+config.yaml
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
